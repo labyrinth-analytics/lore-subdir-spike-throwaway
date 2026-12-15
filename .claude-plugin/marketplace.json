@@ -8,12 +8,12 @@
   "plugins": [
     {
       "name": "loreconvo",
-      "description": "SH-108652 spike: scenario (d1) unresolvable entry",
+      "description": "SH-108652 spike: scenario (d2) interrupted update",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/labyrinth-analytics/lore-subdir-spike-throwaway.git",
         "path": "plugin",
-        "sha": "0000000000000000000000000000000000000000"
+        "sha": "484b9b1843cbc5fde6cd2c0a8ae83f012c283f75"
       }
     }
   ]
