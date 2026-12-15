@@ -1,0 +1,19 @@
+{
+  "name": "lore-subdir-spike",
+  "owner": {
+    "name": "Labyrinth Analytics",
+    "email": "info@labyrinthanalyticsconsulting.com"
+  },
+  "plugins": [
+    {
+      "name": "loreconvo",
+      "description": "SH-108652 spike: git-subdir + sha install test (throwaway)",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/labyrinth-analytics/lore-subdir-spike-throwaway.git",
+        "path": "plugin",
+        "sha": "3a4eee35f18a7185c41ed69398a524d1e31cf93e"
+      }
+    }
+  ]
+}
