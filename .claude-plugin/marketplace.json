@@ -8,12 +8,11 @@
   "plugins": [
     {
       "name": "loreconvo",
-      "description": "SH-108652 spike: scenario (b) target, git-subdir + sha",
+      "description": "SH-108652 spike: scenario (c) rollback to production root-source",
       "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/labyrinth-analytics/lore-subdir-spike-throwaway.git",
-        "path": "plugin",
-        "sha": "be1f3b44e91593e1b63fadecf8c33116c34902ce"
+        "source": "github",
+        "repo": "labyrinth-analytics/loreconvo",
+        "ref": "v0.13.0"
       }
     }
   ]
